@@ -1,0 +1,10 @@
+{
+  "variant": "fixed",
+  "loaded": true,
+  "requests": [
+    {
+      "method": "GET",
+      "hasNotebookHeader": false
+    }
+  ]
+}

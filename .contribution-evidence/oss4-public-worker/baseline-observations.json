@@ -1,0 +1,10 @@
+{
+  "variant": "baseline",
+  "loaded": false,
+  "requests": [
+    {
+      "method": "OPTIONS",
+      "hasNotebookHeader": false
+    }
+  ]
+}
